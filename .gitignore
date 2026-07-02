@@ -9,6 +9,13 @@ dist/
 web-build/
 expo-env.d.ts
 
+# Local caches / builds
+.tmp/
+.gradle-user-home/
+.gradle-user-home-build/
+android/**/build/
+android/.gradle/
+
 # Native
 .kotlin/
 *.orig.*
@@ -32,6 +39,7 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
 
 # typescript
 *.tsbuildinfo
@@ -40,4 +48,3 @@ app-example
 
 # generated native folders
 /ios
-/android

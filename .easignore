@@ -1,0 +1,33 @@
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native generated folders and local outputs
+android/
+ios/
+*.apk
+*.aab
+*.apks
+
+# Gradle and local build caches
+.gradle/
+.gradle-user-home/
+.gradle-user-home-build/
+.tmp/
+
+# Editor / local tooling
+.vscode/
+
+# Debug / logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# Local environment files
+.env*.local
